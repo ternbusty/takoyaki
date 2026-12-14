@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.1](https://github.com/ternbusty/takoyaki/compare/v0.7.0...v0.7.1) (2026-12-14)
+
+
+### 🔗 Dependencies
+
+* **deps:** bump gradle-wrapper from 9.9.3 to 9.9.4 ([3f896cc](https://github.com/ternbusty/takoyaki/commit/3f896ccff1fb8c6f69e7f7a988bc2de6e8251c71))
+* **deps:** bump org.graalvm.buildtools.native from 1.1.20 to 1.1.21 ([164ac18](https://github.com/ternbusty/takoyaki/commit/164ac1861b2b6607c86dc97b383f2294c2eafd43))
+
 ## [0.7.0](https://github.com/ternbusty/takoyaki/compare/v0.6.1...v0.7.0) (2026-12-07)
 
 
